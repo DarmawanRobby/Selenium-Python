@@ -11,7 +11,7 @@ import allure
 
 class TestBranda(unittest.TestCase):
     @allure.title("Verifikasi input nama di halaman Branda")
-    def test_TC002_AksesBranda(self):
+    def test_TC001_AksesBranda(self):
         self.driver = rd.open_browser()
         print( self.driver.title)
         with allure.step("Open Menu Bantuan"):

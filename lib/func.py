@@ -26,3 +26,6 @@ class rd():
         driver.find_element(By.XPATH,"//a[contains(text(),'"+ menu + "')]").click()
         driver.find_element(By.XPATH,"//a[contains(text(),'"+ sub_menu + "')]").click()
         print(label,"Succes")
+    
+    def click_button(driver, button_name):
+        driver.find_element(By.XPATH,"//button[contains(text(),'"+ button_name + "')]")
